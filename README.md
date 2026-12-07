@@ -1,4 +1,24 @@
-# PIXL (Forked From Rawon Archived)
+# PIXL (Discontinued)
+
+> [!WARNING]
+> **PIXL is discontinued and is now [Lynx](https://github.com/PixlGalaxy/Lynx).**
+> This repository is no longer maintained and the `ghcr.io/pixlgalaxy/pixl` image no longer receives updates.
+
+**Lynx** is the same bot, rebuilt from scratch in Rust with a new look and new features:
+- A full player inside Discord (Activity): queue, seek, synced lyrics and settings.
+- YouTube, YouTube Music, Spotify and anything yt-dlp supports.
+- Resumes where it left off after a restart.
+- Several bots at once, so each voice channel can have its own music.
+
+- Website: https://lynx.itzgalaxy.com
+- Source code: https://github.com/PixlGalaxy/Lynx
+- Support server: https://discord.gg/ttyyqrQXZG
+
+---
+
+The original PIXL documentation (forked from Rawon) is kept below for reference.
+
+## PIXL (Forked From Rawon Archived)
 
 > A simple powerful Discord music bot built to fulfill your production desires. Easy to use, with no coding required.
 
